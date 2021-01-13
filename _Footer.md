@@ -1,0 +1,1 @@
+chardida creates software in C#, VB.NET, ASM, and other programming languages. His operating system is Windows 10 Enterprise with Ubuntu 20.04 LTS running in Windows Subsystem for Linux.
