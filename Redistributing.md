@@ -1,0 +1,1 @@
+Numbergen is made in JavaScript, niot to be confused with Java. Please do not redistribute this software before prior permission from me and if I agree to your request you MUST include the license file
